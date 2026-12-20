@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:1b42dd17-f2d7-4028-9218-db7de8a21a60",
+  "serialNumber": "urn:uuid:065b265a-d686-4f2a-b1a4-6eb7b5d7533d",
   "metadata": {
-    "timestamp": "2026-12-13T10:36:06.856Z",
+    "timestamp": "2026-12-20T02:40:32.025Z",
     "tools": {
       "components": [
         {
